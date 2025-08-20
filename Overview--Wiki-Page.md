@@ -12,14 +12,14 @@ This project is a PIN-based smart door lock system. Unlike a standard door lock,
 + The system is easy to deploy using a Yocto image.
 
 ## Block Diagram
-<img alt="image" src="https://github.com/user-attachments/assets/6f0eefda-aeab-4160-8f0f-b9384ff8e4d3" />
+<img alt="image" src="https://github.com/user-attachments/assets/5aa680f1-8b51-406b-b412-ada0c80d0449" />
 
 
 # Target Build System
 I am planing to use Yocto
 
 # Hardware Platform
-+ Raspberry Pi Model B
++ Raspberry Pi 4 Model B
 + 1602 LCD display
 + PCF8574 I2C 8-bit I/O expander
 + 4x4 Matrix Membrane Keypad
