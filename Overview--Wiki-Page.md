@@ -12,7 +12,7 @@ This project is a PIN PIN-based smart door lock system. Unlike a standard door l
 + The system is easy to deploy using a Yocto image.
 
 ## Block Diagram
-<img width="1489" height="782" alt="image" src="https://github.com/user-attachments/assets/6f0eefda-aeab-4160-8f0f-b9384ff8e4d3" />
+<img height="782" alt="image" src="https://github.com/user-attachments/assets/6f0eefda-aeab-4160-8f0f-b9384ff8e4d3" />
 
 
 # Target Build System
