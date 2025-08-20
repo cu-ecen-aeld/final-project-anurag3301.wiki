@@ -43,4 +43,4 @@ This project doesn't rely on any other course, only lot of tutorial, articles an
 TBD: As I start working on the project
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule Link](https://github.com/users/anurag3301/projects/8)
