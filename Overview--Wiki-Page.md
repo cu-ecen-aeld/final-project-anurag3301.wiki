@@ -2,7 +2,7 @@
 
 # Overview
 
-This project is a PIN PIN-based smart door lock system. Unlike a standard door lock, which is intended to be used with a single PIN, this system uses a unique key for every user. 
+This project is a PIN-based smart door lock system. Unlike a standard door lock, which is intended to be used with a single PIN, this system uses a unique key for every user. 
 
 + A standered 4x4 Keypad matrix which has keys: 0-9, A-D, * and #. The pin will be 6 characters long, including the number digits and the four alphabet characters, making it very tollerable against bruteforce attacks. This keypad will be connected to the Raspberry Pi 4 using GPIO.
 + A simple relay will be connected to a GPIO to control unlocking the door, the relay can operate any door actuators like a solenoid or eletromagnet.
