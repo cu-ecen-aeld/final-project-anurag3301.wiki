@@ -26,7 +26,7 @@ I am planing to use Yocto
 + 5V Replay Module
 
 # Open Source Projects Used
-For now I'll be only needing Yocto and GNU LibC
+For now I'll be only needing [Yocto](https://www.yoctoproject.org) and [GNU LibC](https://www.gnu.org/software/libc/)
 
 # Previously Discussed Content
 + Writing Yocto Meta-Layers
@@ -42,7 +42,7 @@ For now I'll be only needing Yocto and GNU LibC
 This project doesn't rely on any other course, only lot of tutorial, articles and documentations.
 
 # Source Code Organization
-TBD: As I start working on the project
+Project Source: https://github.com/cu-ecen-aeld/final-project-anurag3301
 
 # Schedule Page
 [Schedule Link](https://github.com/users/anurag3301/projects/8)
