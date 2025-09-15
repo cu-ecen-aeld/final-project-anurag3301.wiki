@@ -44,7 +44,8 @@ This project doesn't rely on any other course, only lot of tutorial, articles an
 # Source Code Organization
 Project Source: https://github.com/cu-ecen-aeld/final-project-anurag3301
 
-# [Project Video](https://github.com/cu-ecen-aeld/final-project-anurag3301/wiki/anurag3301's-Final-Project-Video)
+# Project Video
+[Link to project video](https://github.com/cu-ecen-aeld/final-project-anurag3301/wiki/anurag3301's-Final-Project-Video)
 
 # Schedule Page
 [Schedule Link](https://github.com/users/anurag3301/projects/8)
